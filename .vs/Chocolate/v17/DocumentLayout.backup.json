@@ -3,68 +3,76 @@
   "WorkspaceRootPath": "M:\\Api\\Chocolate\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\dto\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\dto\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\dto\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\dto\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\subcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\subcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\catgories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\catgories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\repositories\\iproductsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\repositories\\iproductsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\dto\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\dto\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\dto\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\dto\\ordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\catgories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\catgories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\models\\subcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\models\\subcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|solutionrelative:chocolate\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DF69A7BD-2F63-43B5-9623-C4DA025FD34D}|Chocolate\\Chocolate.csproj|m:\\api\\chocolate\\chocolate\\data\\shopcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -90,19 +98,114 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Program.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Program.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Program.cs*",
+              "RelativeToolTip": "Chocolate\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:50:20.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Controllers\\ProductsController.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\ProductsController.cs*",
+              "RelativeToolTip": "Chocolate\\Controllers\\ProductsController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:48:24.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Controllers\\OrdersController.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\OrdersController.cs*",
+              "RelativeToolTip": "Chocolate\\Controllers\\OrdersController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:53:15.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersRepository.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\OrdersRepository.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Repositories\\OrdersRepository.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\OrdersRepository.cs",
+              "RelativeToolTip": "Chocolate\\Repositories\\OrdersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:47:54.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Services\\ProductService.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Services\\ProductService.cs",
+              "RelativeToolTip": "Chocolate\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:09:44.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Services\\IProductService.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Services\\IProductService.cs",
+              "RelativeToolTip": "Chocolate\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:39:58.19Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ordersDto.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\DTO\\ordersDto.cs",
-              "RelativeDocumentMoniker": "Chocolate\\DTO\\ordersDto.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\DTO\\ordersDto.cs",
-              "RelativeToolTip": "Chocolate\\DTO\\ordersDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Services\\OrderService.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Services\\OrderService.cs",
+              "RelativeToolTip": "Chocolate\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T16:08:52.443Z",
+              "WhenOpened": "2025-11-04T16:58:57.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductsRepository.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\IProductsRepository.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Repositories\\IProductsRepository.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\IProductsRepository.cs",
+              "RelativeToolTip": "Chocolate\\Repositories\\IProductsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:38:40.39Z",
               "EditorCaption": ""
             },
             {
@@ -113,27 +216,14 @@
               "RelativeDocumentMoniker": "Chocolate\\Repositories\\ProductsRepository.cs",
               "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\ProductsRepository.cs",
               "RelativeToolTip": "Chocolate\\Repositories\\ProductsRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T15:47:32.006Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Controllers\\ProductsController.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "Chocolate\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAG4AAAAAAAAAAAAAwH4AAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T10:48:24.646Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "productsDto.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\DTO\\productsDto.cs",
               "RelativeDocumentMoniker": "Chocolate\\DTO\\productsDto.cs",
@@ -141,25 +231,36 @@
               "RelativeToolTip": "Chocolate\\DTO\\productsDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T16:17:21.296Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T16:17:21.296Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrdersRepository.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\OrdersRepository.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Repositories\\OrdersRepository.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Repositories\\OrdersRepository.cs",
-              "RelativeToolTip": "Chocolate\\Repositories\\OrdersRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBkAAAAeAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "Chocolate\\Models\\Orders.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Models\\Orders.cs",
+              "RelativeToolTip": "Chocolate\\Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T15:47:54.679Z",
+              "WhenOpened": "2025-11-03T14:29:53.28Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
+              "Title": "ordersDto.cs",
+              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\DTO\\ordersDto.cs",
+              "RelativeDocumentMoniker": "Chocolate\\DTO\\ordersDto.cs",
+              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\DTO\\ordersDto.cs",
+              "RelativeToolTip": "Chocolate\\DTO\\ordersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:08:52.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Catgories.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Models\\Catgories.cs",
               "RelativeDocumentMoniker": "Chocolate\\Models\\Catgories.cs",
@@ -167,8 +268,7 @@
               "RelativeToolTip": "Chocolate\\Models\\Catgories.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T13:26:05.5Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-21T13:26:05.5Z"
             },
             {
               "$type": "Document",
@@ -180,25 +280,11 @@
               "RelativeToolTip": "Chocolate\\Models\\Products.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T10:38:40.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T10:38:40.012Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Orders.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Models\\Orders.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Models\\Orders.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Models\\Orders.cs*",
-              "RelativeToolTip": "Chocolate\\Models\\Orders.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-03T14:29:53.28Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "Users.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Models\\Users.cs",
               "RelativeDocumentMoniker": "Chocolate\\Models\\Users.cs",
@@ -206,38 +292,11 @@
               "RelativeToolTip": "Chocolate\\Models\\Users.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T10:16:32.57Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T10:16:32.57Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OrdersController.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\OrdersController.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Controllers\\OrdersController.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\OrdersController.cs",
-              "RelativeToolTip": "Chocolate\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T14:53:15.141Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrderService.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Services\\OrderService.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Services\\OrderService.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Services\\OrderService.cs",
-              "RelativeToolTip": "Chocolate\\Services\\OrderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T16:58:57.208Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "UsersController.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "Chocolate\\Controllers\\UsersController.cs",
@@ -245,12 +304,11 @@
               "RelativeToolTip": "Chocolate\\Controllers\\UsersController.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAA6wD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T10:18:24.109Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-16T10:18:24.109Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "SubCategories.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Models\\SubCategories.cs",
               "RelativeDocumentMoniker": "Chocolate\\Models\\SubCategories.cs",
@@ -258,25 +316,11 @@
               "RelativeToolTip": "Chocolate\\Models\\SubCategories.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T15:57:41.471Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-25T15:57:41.471Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Services\\ProductService.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Services\\ProductService.cs",
-              "RelativeToolTip": "Chocolate\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T16:09:44.058Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Chocolate\\Controllers\\WeatherForecastController.cs",
@@ -288,19 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Program.cs",
-              "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Program.cs",
-              "RelativeDocumentMoniker": "Chocolate\\Program.cs",
-              "ToolTip": "M:\\Api\\Chocolate\\Chocolate\\Program.cs",
-              "RelativeToolTip": "Chocolate\\Program.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAgAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T10:50:20.032Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "ShopContextFactory.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Data\\ShopContextFactory.cs",
               "RelativeDocumentMoniker": "Chocolate\\Data\\ShopContextFactory.cs",
@@ -312,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "ShopContext.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Data\\ShopContext.cs",
               "RelativeDocumentMoniker": "Chocolate\\Data\\ShopContext.cs",
@@ -320,12 +352,11 @@
               "RelativeToolTip": "Chocolate\\Data\\ShopContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T14:24:41.303Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-21T14:24:41.303Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "Chocolate.csproj",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\Chocolate.csproj",
               "RelativeDocumentMoniker": "Chocolate\\Chocolate.csproj",
@@ -337,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "WeatherForecast.cs",
               "DocumentMoniker": "M:\\Api\\Chocolate\\Chocolate\\WeatherForecast.cs",
               "RelativeDocumentMoniker": "Chocolate\\WeatherForecast.cs",

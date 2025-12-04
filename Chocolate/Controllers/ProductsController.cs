@@ -14,8 +14,15 @@ namespace Chocolate.Controllers
     [ApiController]
     public class ProductsController:ControllerBase
     {
-        private readonly ProductService _productService = new();
-        private readonly ProductsRepository _productRepository = new();
+        private readonly IProductService _productService ;
+        private readonly IProductsRepository _productRepository;
+
+        public ProductsController(IProductService productService, IProductsRepository productRepository)
+        {
+            _productService = productService;
+            _productRepository = productRepository;
+        }
+
         public List<Products> productsList = new List<Products>()
         {
             new Products (){ Id = 1,Name="שוקולד בלגי",Cost=17 },

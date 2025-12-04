@@ -9,7 +9,7 @@ using System.Net;
 namespace Chocolate.Repositories
 {
 
-    public class ProductsRepository
+    public class ProductsRepository : IProductsRepository
     {
         ShopContext context = ShopContextFactory.CreateContext();
         public List<productsWithCategoryDto> GetProductsWithCategoryDto()
@@ -95,21 +95,21 @@ namespace Chocolate.Repositories
 
         public Products[] addSumProducts(List<productsDto1> products)
         {
-            Products[] p=new Products[products.Count];
-            for (int i = 0; i < p.Length; i++)  
+            Products[] p = new Products[products.Count];
+            for (int i = 0; i < p.Length; i++)
             {
-                p[i]=new Products();
+                p[i] = new Products();
                 p[i].Name = products[i].Name;
                 p[i].Description = products[i].Description;
                 p[i].Cost = products[i].Cost;
-                p[i].isDeleted= products[i].isDeleted;
+                p[i].isDeleted = products[i].isDeleted;
                 p[i].CategoryId = products[i].CategoryId;
-                
+
             }
             context.Products.AddRange(p);
             context.SaveChanges();
-            
-            
+
+
             return p;
         }
         //public List<productsWithSubCategories> productsWithSubCategories()
@@ -196,13 +196,13 @@ namespace Chocolate.Repositories
                  new SqlParameter("@CategoryId", 1),
                  new SqlParameter("@isDeleted", false)
             };
-               
+
                 context.Database.ExecuteSqlRaw("exec addProductPro  @newproduct OUTPUT,@Name,@Description,@Cost,@CategoryId,@isDeleted",
                 param2);
-                
+
                 transaction.Commit();
                 return true;
-                
+
             }
             catch
 
@@ -213,5 +213,5 @@ namespace Chocolate.Repositories
 
             }
         }
-    }                                            
+    }
 }                                                  

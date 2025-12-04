@@ -3,7 +3,7 @@ using Chocolate.Repositories;
 
 namespace Chocolate.Services
 {
-    public class OrderService
+    public class OrderService : IOrderService
     {
         private readonly OrdersRepository _repository = new();
 

@@ -4,7 +4,7 @@ using Chocolate.Repositories;
 
 namespace Chocolate.Services
 {
-    public class ProductService
+    public class ProductService : IProductService
     {
         private readonly ProductsRepository _repository = new();
 

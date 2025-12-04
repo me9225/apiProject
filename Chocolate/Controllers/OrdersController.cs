@@ -1,4 +1,5 @@
 ﻿using Chocolate.Models;
+using Chocolate.Repositories;
 using Chocolate.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.HttpResults;
@@ -12,9 +13,16 @@ namespace Chocolate.Controllers
     [ApiController]
     public class OrdersController : ControllerBase
     {
-        private readonly OrderService _orderService = new();
-
         
+        private readonly IOrderService _orderService;
+        private readonly IOrdersRepository _orderRepository;
+
+        public OrdersController(IOrderService orderService, IOrdersRepository ordersRepository)
+        {
+            _orderService = orderService;
+            _orderRepository = ordersRepository;
+        }
+
         [HttpGet]
 
         [Route("GetOrderWithProducts")]

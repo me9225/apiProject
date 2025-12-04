@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Chocolate.Repositories
 {
-    public class OrdersRepository
+    public class OrdersRepository : IOrdersRepository
     {
         ShopContext context = ShopContextFactory.CreateContext();
         public dynamic GetOrderWithProducts()
@@ -25,7 +25,7 @@ namespace Chocolate.Repositories
 
         public Orders addOrder(Orders order)
         {
-            
+
             context.Orders.Add(order);
             context.SaveChanges();
             return order;
@@ -35,7 +35,7 @@ namespace Chocolate.Repositories
         //    var product = context.Products
         //                    .Where(o => o.Id == Id)
         //                    .ToList();
-            
+
         //    context.Delete(product[0]);
         //    return product[0];
         //}
